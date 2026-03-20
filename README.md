@@ -40,9 +40,6 @@ pip install stable-baselines3
 pip install gymnasium
 pip install mujoco
 pip install tensorboard
-
-# Or use the project's virtual environment
-source so_arm101_env/bin/activate
 ```
 
 ## Quick Start
